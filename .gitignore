@@ -1,0 +1,10 @@
+# 音频文件可能有版权，不随仓库分发（页面会自动回退到内置合成音乐）
+vendor/audio/music.*
+vendor/audio/*.mp3
+vendor/audio/*.ogg
+vendor/audio/*.wav
+
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
