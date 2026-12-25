@@ -92,7 +92,10 @@ npm i -g netlify-cli && netlify deploy --prod --dir .
 
 ## 自定义
 
-- **背景音乐**：把任意音频命名为 `music.mp3`（或 `.ogg` / `.wav`）放入 `vendor/audio/` 即自动生效，无需改代码。注意自行确认音源版权
+- **背景音乐**：页面自动查找 `vendor/audio/music.mp3`（或 `.ogg` / `.wav`），找到即循环播放，无需改代码。仓库默认不带音频，可自行准备：
+  - 用自己的音乐：命名为 `music.mp3` 放入 `vendor/audio/` 即可
+  - 想用作者同款：曲目为 **《All I Want for Christmas Is You》- Mariah Carey**，请自行搜索下载（该录音受版权保护，请仅作个人使用，勿再分发）
+  - 什么都不放：自动回退内置八音盒版《Jingle Bells》（WebAudio 合成），功能完整
 - **副标题文案**：改 `index.html` 中 `class="sub"` 一行
 - **署名**：改 `index.html` 中 `id="credit"` 的文字
 - **默认主题色 / 粒子密度**：搜索 `TREE_H`、`BRANCHES` 等常量按注释调整
