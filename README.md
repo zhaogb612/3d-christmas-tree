@@ -4,6 +4,8 @@
 
 无需构建、无框架依赖。Three.js r160 与辉光后期模块已全部本地化，部署后不依赖 jsdelivr 等境外 CDN（书法字体走国内镜像 fonts.loli.net，离线时自动回退系统行楷/楷体）。
 
+> **背景音乐**：本站同款曲目为 **《All I Want for Christmas Is You》- Mariah Carey**。仓库出于版权考虑不附带音频文件，页面会自动回退内置合成音乐；想用同款或自己的音乐，请自行下载后放入 `vendor/audio/`（详见下文「自定义」）。
+
 ## 在线效果
 
 - 粒子圣诞树：9 条螺旋下垂树枝 + 内部体积填充 + 枝尖积雪 + 外层霜雪，约 8000 粒子构成真实树形
@@ -11,7 +13,7 @@
 - 双层雪花（远层细密慢飘 + 近层大朵快落）
 - 后期：UnrealBloom 辉光 + ACES 色调映射 + 暗角
 - 烟花：单击/轻点绽放，开场自动三发，此后每 6.5 秒一发（页面隐藏时暂停）
-- 背景音乐：自动查找 `vendor/audio/music.mp3 / .ogg / .wav`，找到即循环播放；都没有时回退内置八音盒版《Jingle Bells》（WebAudio 实时合成，零音频文件）。进入页面自动尝试播放，被浏览器拦截则首次点击后播放，左下角可开关
+- 背景音乐：同款曲目《All I Want for Christmas Is You》- Mariah Carey（自行放置 `vendor/audio/music.mp3 / .ogg / .wav`，找到即循环播放）；都没有时回退内置八音盒版《Jingle Bells》（WebAudio 实时合成，零音频文件）。进入页面自动尝试播放，被浏览器拦截则首次点击后播放，左下角可开关
 - 右下角署名「制作 · zhaogb」
 
 ## 交互
